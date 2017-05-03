@@ -29,13 +29,25 @@ Attributes are properties on mobs and players. For the details of attribute itse
 `config/hungryanimals/attributes/pig.json`
 
     {
-        "hungryanimals.hunger_bmr" : { "value" : 0.004, "register" : true},
-        "hungryanimals.hunger_max" : { "value" : 400, "register" : true},
-        "hungryanimals.courtship_hunger" : { "value" : 20, "register" : true},
-        "hungryanimals.courtship_probability" : { "value" : 0.0025, "register" : true},
-        "hungryanimals.courtship_hungerCondition" : { "value" : 0.8, "register" : true},
-        "hungryanimals.excretion_factor" : { "value" : 0.02, "register" : true},
-        "hungryanimals.child_hunger" : { "value" : 100, "register" : true},
-        "generic.maxHealth" : { "value" : 20, "register" : false},
-        "generic.movementSpeed" : { "value" : 0.25, "register" : false}
+        "hungryanimals.hunger_bmr" : 0.004,
+        "hungryanimals.hunger_max" : 400,
+        "hungryanimals.courtship_hunger" : 20,
+        "hungryanimals.courtship_probability" : 0.0025,
+        "hungryanimals.courtship_hunger_condition" : 0.8,
+        "hungryanimals.excretion_factor" : 0.02,
+        "hungryanimals.child_hunger" : 100,
+        "generic.maxHealth" : 20,
+        "generic.movementSpeed" : 0.25
     }
+
+This JSON file will set each attribute's base value to indicated number. Brief explanations of each attribute are listed below. You can also check other documents for their details.
+
+## Attribute List
+
++ `hungryanimals.hunger_bmr` : It is an amount of hunger which an animal consumes every Minecraft tick. 
++ `hungryanimals.hunger_max` : It is an amount of hunger which an animal can have maximally.
++ `hungryanimals.courtship_hunger` : It is an amount of hunger which an animal consumes every time it falls in love.
++ `hungryanimals.courtship_probability` : It is a probability from 0 to 1 which determines how frequent an animal falls in love.
++ `hungryanimals.courtship_hunger_condition` : It is a ratio of hunger to maximum hunger which an animal starts to fall in love. It ranges from 0(starving) to 1(full)
++ `hungryanimals.excretion_factor` : It is an amount of excretion value which an animal accumulates every time it consumes hunger. Larger value will make animals to excrete more.
++ `hungryanimals.child_hunger` : It is an amount of hunger which an animal consumes every it spawns baby.
