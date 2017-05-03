@@ -13,5 +13,13 @@ AI is a set of instructions to order each animal in Minecraft world. Internal im
         "type" : "herbivore"
     }
 
-This JSON file specifies chicken's AI as `herbivore`. Inside `type` field, predefined types can only be specified. Right now, Hungry Animals have only 2 AI types : `herbivore` and `pig`. `herbivore` is an AI fore herbivores. `pig` is almost identical to `herbivore` but it makes target animal to follow `carrot on a stick`.
+This JSON file specifies chicken's AI as `herbivore`. Inside `type` field, predefined types can only be specified. Please refer following paragraph to check possible AI types.
+
+## AI Types
+
+Right now, Hungry Animals have only 2 AI types, `herbivore` and `pig`. `carnivore` will be added soon.
+
++ `herbivore` : AI for herbivores. The animal becomes passive and to be frightened by players. They will eat blocks and items but not other animals.
++ `pig` : AI for pigs. It is almost identical to `herbivore` but the animals will also follow carrot on a stick.
+
 
