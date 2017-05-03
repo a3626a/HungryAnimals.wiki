@@ -22,4 +22,20 @@ Right now, Hungry Animals have only 2 AI types, `herbivore` and `pig`. `carnivor
 + `herbivore` : AI for herbivores. The animal becomes passive and to be frightened by players. They will eat blocks and items but not other animals.
 + `pig` : AI for pigs. It is almost identical to `herbivore` but the animals will also follow carrot on a stick.
 
+# Attribute
 
+Attributes are properties on mobs and players. For the details of attribute itself refer this [page](http://minecraft.gamepedia.com/Attribute). Hungry Animals added lots of attributes to animals. These values can be adjusted by configuration system. Similarly to AI, 1 JSON file exists for each animal, inside `config/hungryanimals/attributes`. Let's see an example.
+
+`config/hungryanimals/attributes/pig.json`
+
+    {
+        "hungryanimals.hunger_bmr" : { "value" : 0.004, "register" : true},
+        "hungryanimals.hunger_max" : { "value" : 400, "register" : true},
+        "hungryanimals.courtship_hunger" : { "value" : 20, "register" : true},
+        "hungryanimals.courtship_probability" : { "value" : 0.0025, "register" : true},
+        "hungryanimals.courtship_hungerCondition" : { "value" : 0.8, "register" : true},
+        "hungryanimals.excretion_factor" : { "value" : 0.02, "register" : true},
+        "hungryanimals.child_hunger" : { "value" : 100, "register" : true},
+        "generic.maxHealth" : { "value" : 20, "register" : false},
+        "generic.movementSpeed" : { "value" : 0.25, "register" : false}
+    }
