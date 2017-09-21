@@ -5,7 +5,7 @@ Hungry Animals uses JSON format, not Forge's built-in config. JSON is used in va
 On this page, I am going to explain AIs, attributes, food preferences, and loot tables. These 4 categories are directly related to manipulate animals.
 
 # AI
-AI is a set of instructions to order each animal in Minecraft world. Internal implementation of AI is too complicated to adjust in config file so you can also specify "AI Type" by config. There are 1 JSON file for each corresponding animals in `config/hungryanimals/ais`. Here's an example.
+AI is a set of instructions to order each animal in Minecraft world. Internal implementation of AI is too complicated to adjust in config file so you can just specify "AI Type" by config. There are 1 JSON file for each corresponding animals in `config/hungryanimals/ais`. Here's an example.
 
 `config/hungryanimals/ais/chicken.json`
 
