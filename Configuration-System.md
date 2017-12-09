@@ -2,7 +2,7 @@ Hungry Animals focuses on providing variety of configurations. Therefore its con
 
 Hungry Animals uses JSON format, not Forge's built-in config. JSON is used in vanilla Minecraft so you might be familiar with JSON already.
 
-On this page, I am going to explain AIs, attributes, food preferences, and loot tables. These 4 categories are directly related to manipulate animals.
+On this page, I am going to explain AIs, attributes, food preferences, and loot tables. These 4 categories are directly related to manipulating animals.
 
 # AI
 AI is a set of instructions to order each animal in Minecraft world. Internal implementation of AI is too complicated to adjust in config file so you can just specify "AI Type" by config. There are 1 JSON file for each corresponding animals in `config/hungryanimals/ais`. Here's an example.
@@ -51,3 +51,35 @@ This JSON file will set each attribute's base value to indicated number. Brief e
 + `hungryanimals.courtship_hunger_condition` : It is a ratio of hunger to maximum hunger which an animal starts to fall in love. It ranges from 0(starving) to 1(full)
 + `hungryanimals.excretion_factor` : It is an amount of excretion value which an animal accumulates every time it consumes hunger. Larger value will make animals to excrete more.
 + `hungryanimals.child_hunger` : It is an amount of hunger which an animal consumes every it spawns baby.
+
+# Food Preferences
+Food preferences determines which food animals are attracted, eat. There are two kinds of food preferences. One is 'item', and the other is 'block'.
+
+## Item
+Item Preferences are saved under `config/hungryanimals/food_preferences_item`. There are json files for each animals inside this directory. Let't take a look insdie `config/hungryanimals/food_preferences/item/pig.json`
+
+`config/hungryanimals/food_preferences/item/pig.json`
+
+    [
+        {
+            "item": {
+                "name": "minecraft:wheat"
+            },
+            "hunger": 50
+        },
+        {
+            "item": {
+                "name": "minecraft:reeds"
+            },
+            "hunger": 20
+        }
+    ]
+
+Usually, animals can eat multiple types of items, so item food preferences are lists. Each object inside the list contains 'item' and 'hunger' field. 'item' field specifies item, 'hunger' field specifies the amount of hunger gained. Additionally, inside 'item' field, you can specify 'damage'. Following item object indicates 'Lapis Lazuli'
+
+    "item": {
+        "name": "minecraft:dye",
+        "damage": 4
+    }
+
+## Block
