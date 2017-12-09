@@ -75,11 +75,13 @@ Item Preferences are saved under `config/hungryanimals/food_preferences_item`. T
         }
     ]
 
-Usually, animals can eat multiple types of items, so item food preferences are lists. Each object inside the list contains 'item' and 'hunger' field. 'item' field specifies item, 'hunger' field specifies the amount of hunger gained. Additionally, inside 'item' field, you can specify 'damage'. Following item object indicates 'Lapis Lazuli'
+Usually, animals can eat multiple types of items, so item food preferences are lists. Each object inside the list contains 'item' and 'hunger' field. 'item' field specifies item to eat, 'hunger' field specifies the amount of hunger gained. Additionally, inside 'item' field, you can specify 'damage'. Following item object indicates 'Lapis Lazuli'
 
     "item": {
         "name": "minecraft:dye",
         "damage": 4
     }
+
+Animals eat and are attracted to the items on their corresponding lists. They actively move to eat fallen items, and handed items. Players can feed the animals with the items. Wild animals are less attracted.
 
 ## Block
