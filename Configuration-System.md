@@ -53,10 +53,10 @@ This JSON file will set each attribute's base value to indicated number. Brief e
 + `hungryanimals.child_hunger` : It is an amount of hunger which an animal consumes every it spawns baby.
 
 # Food Preferences
-Food preferences determines which food animals are attracted, eat. There are two kinds of food preferences. One is 'item', and the other is 'block'.
+Food preferences determine which food animals are attracted, eat. There are two kinds of food preferences. One is 'item', and the other is 'block'.
 
 ## Item
-Item Preferences are saved under `config/hungryanimals/food_preferences_item`. There are json files for each animals inside this directory. Let't take a look insdie `config/hungryanimals/food_preferences/item/pig.json`
+Item Preferences are saved under `config/hungryanimals/food_preferences/item`. There are json files for each animals inside this directory. Let't take a look into `config/hungryanimals/food_preferences/item/pig.json`
 
 `config/hungryanimals/food_preferences/item/pig.json`
 
@@ -85,3 +85,34 @@ Usually, animals can eat multiple types of items, so item food preferences are l
 Animals eat and are attracted to the items on their corresponding lists. They actively move to eat fallen items, and handed items. Players can feed the animals with the items. Wild animals are less attracted.
 
 ## Block
+Block Preferences are saved under `config/hungryanimals/food_preferences/block`. There are json files for each animals inside this directory. Let't take a look into `config/hungryanimals/food_preferences/block/pig.json`
+
+`config/hungryanimals/food_preferences/block/pig.json`
+
+    [
+        {
+            "block": {
+                "name": "minecraft:tallgrass",
+                "type": "tall_grass"
+            },
+            "hunger": 15
+        },
+        {
+            "block": {
+                "name": "minecraft:tallgrass",
+                "type": "fern"
+            },
+            "hunger": 15
+        },
+        {
+            "block": {
+                "name": "minecraft:carrots",
+                "age": 7
+            },
+            "hunger": 40
+        }
+    ]
+
+It's familiar, right? Everything is similar to item preferences, but there are 'block' not 'item'. 'block' field obviously indicates type of block to eat. Unlock to 'item', 'block' has fields like 'type', 'age'. This sub-fields are properties of block. 
+
+Animals break these blocks to eat. Most wild animals gain hunger from blocks only. If you remove 'tallgrass' from the list, wild animals will starve to death.
