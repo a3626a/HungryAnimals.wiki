@@ -113,6 +113,6 @@ Block Preferences are saved under `config/hungryanimals/food_preferences/block`.
         }
     ]
 
-It's familiar, right? Everything is similar to item preferences, but there are 'block' not 'item'. 'block' field obviously indicates type of block to eat. Unlock to 'item', 'block' has fields like 'type', 'age'. This sub-fields are properties of block. 
+It's familiar, right? Everything is similar to item preferences, but there are 'block' not 'item'. 'block' field obviously indicates type of block to eat. Unlike to 'item', 'block' has fields like 'type', 'age'. This sub-fields are properties of block. 
 
 Animals break these blocks to eat. Most wild animals gain hunger from blocks only. If you remove 'tallgrass' from the list, wild animals will starve to death.
