@@ -116,3 +116,24 @@ Block Preferences are saved under `config/hungryanimals/food_preferences/block`.
 It's familiar, right? Everything is similar to item preferences, but there are 'block' not 'item'. 'block' field obviously indicates type of block to eat. Unlike to 'item', 'block' has fields like 'type', 'age'. This sub-fields are properties of block. 
 
 Animals break these blocks to eat. Most wild animals gain hunger from blocks only. If you remove 'tallgrass' from the list, wild animals will starve to death.
+
+# Loot Table
+
+# Recipe
+
+## Animal Glue
+
+# World
+
+There are configurable constants which are not related to each animal species. These values are stored at `config/hungryanimals/world.json` They are related to excreta, grass growth, and disease.
+
++ `erosion_probability` : Excreta and manure block are eroded naturally. Higher value -> Faster erosion.
++ `erosion_probability_on_hay` : `erosion_probability` on hay floor block. Usually higher than `erosion_probability`
++ `fermentation_probability` : Excreta block ferments into manure block. Higher value -> Faster fermentation.
++ `fertilization_probability` : Excreta and manure block fertilize block underneath, which makes sand to dirt, dirt to grass.  Higher value -> Faster fertilization.
++ `disease_probability` : Excreta block infects nearby animals. Higher value -> More disease.
++ `grass_probability` : Grass grows on grass block naturally. Higher value -> Faster growth.
++ `ripening_probability` : Niter bed block ripens into niter. Higher value -> Faster ripening.
+
+# Animal
+
