@@ -119,9 +119,34 @@ Animals break these blocks to eat. Most wild animals gain hunger from blocks onl
 
 # Loot Table
 
-# Recipe
+# Recipe - Animal Glue
 
-## Animal Glue
+Animal glue is obtained by right clicking water filled cauldron with items like leather, tendon, and bone. Animal glue is used to make composite wood which can make floor covers and trough. Items needed to make cauldron and number of animal glues obtained can be configured.
+
+`config/hungryanimals/recipes/animalglue.json`
+
+    [
+        {
+            "item" : {
+                "name" : "minecraft:leather"
+            },
+            "count" : 6
+        },
+        {
+            "item" : {
+                "name" : "hungryanimals:tendon"
+            },
+            "count" : 4
+        },
+        {
+            "item" : {
+                "name" : "minecraft:bone"
+            },
+            "count" : 2
+        }
+    ]
+
+Animal glue recipe consists of multiple recipes, so JSON file is basically a list. Each entry is a recipe which has 'item' and 'count' field. 'item' field indicates ingredient to make animal glue, and 'count' filed indicates number of animal glues obtained.
 
 # World
 
