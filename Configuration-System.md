@@ -21,21 +21,25 @@ Right now, Hungry Animals have only 2 AI types, `herbivore` and `pig`. `carnivor
 
 + `herbivore` : AI for herbivores. The animal becomes passive and to be frightened by players. They will eat blocks and items but not other animals.
 + `pig` : AI for pigs. It is almost identical to `herbivore` but the animals will also follow carrot on a stick.
++ `horse` : AI for horses. They have mounting game AI for taming.
++ `llama` : AI for llamas. They do ranged attack, and also have mounting game AI.
 
 # Attribute
 
 Attributes are properties on mobs and players. For the details of attribute itself refer this [page](http://minecraft.gamepedia.com/Attribute). Hungry Animals added lots of attributes to animals. These values can be adjusted by configuration system. Similarly to AI, 1 JSON file exists for each animal, inside `config/hungryanimals/attributes`. Let's see an example.
 
-`config/hungryanimals/attributes/pig.json`
+`config/hungryanimals/attributes/minecraft#pig.json`
 
     {
-        "hungryanimals.hunger_bmr" : 0.004,
-        "hungryanimals.hunger_max" : 400,
-        "hungryanimals.courtship_hunger" : 20,
-        "hungryanimals.courtship_probability" : 0.0025,
-        "hungryanimals.courtship_hunger_condition" : 0.8,
+        "hungryanimals.hunger_weight_bmr" : 0.001993798,
+        "hungryanimals.hunger_weight_normal" : 100,
+        "hungryanimals.hunger_stomach_digest" : 0.005981395,
+        "hungryanimals.hunger_stomach_max" : 10.0,
+        "hungryanimals.courtship_weight" : 0.0,
+        "hungryanimals.courtship_probability" : 0.05,
+        "hungryanimals.courtship_stomach_condition" : 0.8,
         "hungryanimals.excretion_factor" : 0.02,
-        "hungryanimals.child_hunger" : 100,
+        "hungryanimals.child_weight" : 25,
         "generic.maxHealth" : 20,
         "generic.movementSpeed" : 0.25
     }
@@ -44,13 +48,15 @@ This JSON file will set each attribute's base value to indicated number. Brief e
 
 ## Attribute List
 
-+ `hungryanimals.hunger_bmr` : It is an amount of hunger which an animal consumes every Minecraft tick. 
-+ `hungryanimals.hunger_max` : It is an amount of hunger which an animal can have maximally.
-+ `hungryanimals.courtship_hunger` : It is an amount of hunger which an animal consumes every time it falls in love.
++ `hungryanimals.hunger_weight_bmr` : It is an amount of weight which an animal consumes every second (20 tick). 
++ `hungryanimals.hunger_weight_normal` : It is a standard of weight of an animal.
++ `hungryanimals.hunger_stomach_digest` : It is amount of food digested every second
++ `hungryanimals.hunger_stomach_max` : It is the size of stomach. Animals can store more food than this.
++ `hungryanimals.courtship_weight` : It is an amount of weight which an animal consumes every time it falls in love.
 + `hungryanimals.courtship_probability` : It is a probability from 0 to 1 which determines how frequent an animal falls in love.
-+ `hungryanimals.courtship_hunger_condition` : It is a ratio of hunger to maximum hunger which an animal starts to fall in love. It ranges from 0(starving) to 1(full)
++ `hungryanimals.courtship_stomach_condition` : It is a ratio of stomach to maximum stomach which an animal starts to fall in love. It ranges from 0(empty) to 1(full)
 + `hungryanimals.excretion_factor` : It is an amount of excretion value which an animal accumulates every time it consumes hunger. Larger value will make animals to excrete more.
-+ `hungryanimals.child_hunger` : It is an amount of hunger which an animal consumes every it spawns baby.
++ `hungryanimals.child_weight` : It is an amount of weight which an animal consumes every it spawns baby.
 
 # Food Preferences
 Food preferences determine which food animals are attracted, eat. There are two kinds of food preferences. One is 'item', and the other is 'block'.
