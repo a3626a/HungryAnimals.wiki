@@ -1,3 +1,5 @@
+Most up-to-date information is inside `config/hungryanimals_example/readme.txt`. 
+
 Hungry Animals focuses on providing variety of configurations. Therefore its configuration system is necessarily complicated. This article will help you to figure out mysterious files and let you configure details of Hungry Animals.
 
 Hungry Animals uses JSON format, not Forge's built-in config. JSON is used in vanilla Minecraft so you might be familiar with JSON already.
