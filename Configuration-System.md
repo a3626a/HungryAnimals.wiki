@@ -4,7 +4,7 @@ Hungry-Animals focuses on providing variety of configurations. Therefore, its co
  - Chicken Eating Ocelots
  - Lava Producing Cows
  - Diamond Laying Chickens
- - Offensive Pigs
+ - Defensive Pigs
  - Modded Animals
 
 ## Easy Config
