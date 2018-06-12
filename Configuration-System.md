@@ -20,9 +20,9 @@ Go to `config/hungryanimals_example/master/master.json`. If you don't have this 
 
 This file is inside "example folder", so editing it won't affect Minecraft. Copy this file into `config/hungryanimals/master/master.json`
 
-`"difficulty"` can be one of `"easy"`, `"normal"`, and `"hard"`. Animals in `"easy"` will give you more items and eat less food.
+`"difficulty"` can be one of `"easy"`, `"normal"`, and `"hard"`. Animals in `"easy"` will eat less food.
 
-`"tempo"` can be one of `"fast"`, `"normal"`, and `"slow"`. Animals in `"fast"` will grow and create babies faster.
+`"tempo"` can be one of `"fast"`, `"normal"`, and `"slow"`. Animals in `"fast"` will grow and create babies faster. Animals eat same amount of food regardless of `"tempo"`, so they will drop less meat in `"fast"`. In other words, wheat to meat conversion rate is constant.
 
 ## HTML Based Documentation
 Most up-to-date and detailed information is inside `config/hungryanimals_example/main.html`. You can open this file using your internet browser like Chrome, Edge, or Firefox.
